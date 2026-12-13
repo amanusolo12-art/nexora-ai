@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NEXORA AI - Your personal learning companion.">
+  <title>NEXORA AI | Learn Smarter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="#" class="logo">NEXORA<span>AI</span></a>
+    <div class="nav-links">
+      <a href="#features">Features</a>
+      <a href="#tutor">AI Tutor</a>
+      <a href="#about">About</a>
+    </div>
+    <a href="#tutor" class="nav-button">Get Started</a>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <div class="tag">✦ YOUR INTELLIGENT STUDY PARTNER</div>
+        <h1>Think Smarter.<br><span>Learn Without Limits.</span></h1>
+        <p>
+          Meet your personal AI learning companion.
+          Understand difficult topics, practice your knowledge
+          and make every study session count.
+        </p>
+        <a href="#tutor" class="primary-button">Explore NEXORA →</a>
+        <div class="trust">Built for curious minds everywhere.</div>
+      </div>
+
+      <div class="hero-card">
+        <div class="sparkle">✦</div>
+        <div class="orb">N</div>
+        <h3>Your ideas have no limits.</h3>
+        <p>Ask. Discover. Understand.</p>
+      </div>
+    </section>
+
+    <section class="features" id="features">
+      <div class="section-heading">
+        <span>WHAT WE OFFER</span>
+        <h2>One platform. Smarter learning.</h2>
+        <p>Click any tool below to start a session.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card" onclick="setMode('tutor')" style="cursor: pointer;">
+          <div class="feature-icon">✧</div>
+          <h3>AI Tutor</h3>
+          <p>Explore difficult subjects with simple explanations.</p>
+        </article>
+        <article class="feature-card" onclick="setMode('quiz')" style="cursor: pointer;">
+          <div class="feature-icon">▤</div>
+          <h3>Quiz Maker</h3>
+          <p>Test what you know with practice questions.</p>
+        </article>
+        <article class="feature-card" onclick="setMode('planner')" style="cursor: pointer;">
+          <div class="feature-icon">◷</div>
+          <h3>Study Planner</h3>
+          <p>Organize your time and build better study habits.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="tutor-section" id="tutor">
+      <div class="section-heading">
+        <span>MEET YOUR STUDY PARTNER</span>
+        <h2>What do you want to learn?</h2>
+        <p>Ask NEXORA anything—powered by live AI.</p>
+      </div>
+
+      <div class="chat-box">
+        <div class="chat-header">
+          <div class="status-dot"></div>
+          <span id="chat-title">NEXORA AI Tutor</span>
+          <span class="demo-label">LIVE</span>
+        </div>
+
+        <div id="chat-output" class="chat-output">
+          <div class="message bot">
+            Hello! 👋 I'm NEXORA. What would you like to learn today?
+          </div>
+        </div>
+
+        <form id="question-form">
+          <input id="question" type="text"
+            placeholder="Ask me something..."
+            maxlength="500" required>
+          <button type="submit">Ask →</button>
+        </form>
+        <p class="demo-note">Tip: Click AI Tutor, Quiz Maker, or Study Planner above to switch modes.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer id="about">
+    <a href="#" class="logo">NEXORA<span>AI</span></a>
+    <p>Learn smarter. Think bigger. Go further.</p>
+    <p class="copyright">© 2026 NEXORA. A learning project.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
